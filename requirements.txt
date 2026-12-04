@@ -1,0 +1,5 @@
+Django>=5.2,<6.2
+pandas>=2.2
+scikit-learn>=1.6
+# Optional, only if you choose MySQL instead of the default SQLite database:
+# mysqlclient>=2.2

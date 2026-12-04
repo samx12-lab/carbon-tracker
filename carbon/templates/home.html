@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Carbon Tracker</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4faf6;
+            color: #222;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            height: 70px;
+            background-color: #198754;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 0 60px;
+        }
+
+        .logo {
+            color: white;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+
+        /* HERO SECTION */
+
+        .hero {
+            min-height: 450px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+
+            padding: 50px;
+
+            background: linear-gradient(
+                rgba(25, 135, 84, 0.85),
+                rgba(25, 135, 84, 0.85)
+            ),
+            url("background.jpg");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-content {
+            max-width: 750px;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .hero-button {
+            display: inline-block;
+
+            background-color: white;
+            color: #198754;
+
+            padding: 13px 30px;
+
+            border-radius: 8px;
+
+            text-decoration: none;
+
+            font-weight: bold;
+        }
+
+
+        /* CARBON FOOTPRINT SECTION */
+
+        .about {
+            padding: 70px 80px;
+            text-align: center;
+        }
+
+        .about h2 {
+            color: #198754;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 850px;
+            margin: auto;
+
+            line-height: 1.8;
+            font-size: 17px;
+
+            color: #555;
+        }
+
+
+        /* CALCULATOR SECTION */
+
+        .calculator-section {
+            padding: 60px 80px;
+
+            background-color: #eaf7ee;
+
+            text-align: center;
+        }
+
+        .calculator-section h2 {
+            font-size: 32px;
+            color: #198754;
+
+            margin-bottom: 15px;
+        }
+
+        .calculator-section > p {
+            color: #555;
+            margin-bottom: 40px;
+        }
+
+
+        /* CARDS */
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 300px;
+
+            background-color: white;
+
+            padding: 35px 25px;
+
+            border-radius: 15px;
+
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card .icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            color: #198754;
+
+            font-size: 24px;
+
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #666;
+
+            line-height: 1.6;
+
+            margin-bottom: 25px;
+        }
+
+        .card a {
+            display: inline-block;
+
+            background-color: #198754;
+
+            color: white;
+
+            padding: 11px 25px;
+
+            border-radius: 7px;
+
+            text-decoration: none;
+
+            font-weight: bold;
+        }
+
+        .card a:hover {
+            background-color: #146c43;
+        }
+
+
+        /* FOOTER */
+
+        footer {
+            background-color: #146c43;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 25px;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- NAVIGATION BAR -->
+
+    <nav>
+
+        <div class="logo">
+            Carbon Tracker
+        </div>
+
+        <ul>
+
+            <li>
+                <a href="/home/">Home</a>
+            </li>
+
+            <li>
+                <a href="#about">About</a>
+            </li>
+
+            <li>
+                <a href="#calculator">Calculate</a>
+            </li>
+
+            <li>
+                <a href="/logout/">Logout</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Understand Your Carbon Footprint
+            </h1>
+
+            <p>
+                Carbon Tracker helps you understand and estimate
+                the amount of carbon emissions produced through
+                everyday activities and industrial activities.
+            </p>
+
+            <a href="#calculator" class="hero-button">
+                Calculate Your Footprint
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ABOUT CARBON FOOTPRINT -->
+
+    <section class="about" id="about">
+
+        <h2>
+            What is a Carbon Footprint?
+        </h2>
+
+        <p>
+            A carbon footprint is the total amount of greenhouse
+            gases released into the atmosphere as a result of
+            activities such as energy consumption, transportation,
+            resource usage, and industrial operations. Measuring
+            carbon emissions can help individuals and industries
+            understand their environmental impact and identify
+            ways to reduce it.
+        </p>
+
+    </section>
+
+
+
+    <!-- CALCULATOR SECTION -->
+
+    <section class="calculator-section" id="calculator">
+
+        <h2>
+            Choose Your Category
+        </h2>
+
+        <p>
+            Select a category to estimate your carbon emissions.
+        </p>
+
+
+        <div class="cards">
+
+
+            <!-- INDIVIDUAL -->
+
+            <div class="card">
+
+                <div class="icon">
+                    👤
+                </div>
+
+                <h3>
+                    Individual
+                </h3>
+
+                <p>
+                    Calculate your personal carbon footprint
+                    based on transportation, lifestyle,
+                    energy usage, and other daily activities.
+                </p>
+
+                <a href="/individual/">Calculate</a>
+
+            </div>
+
+
+
+            <!-- INDUSTRY -->
+
+            <div class="card">
+
+                <div class="icon">
+                    🏭
+                </div>
+
+                <h3>
+                    Industry
+                </h3>
+
+                <p>
+                    Estimate industrial carbon emissions based
+                    on energy consumption, production activities,
+                    resources, and other industrial operations.
+                </p>
+
+                <a href="#" aria-disabled="true" onclick="return false;">
+                    Coming Soon
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Carbon Tracker | Building a Sustainable Future
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
